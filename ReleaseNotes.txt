@@ -1,0 +1,15 @@
+Phase Relay - Version 0.1
+Proof of Concept
+
+Implemented Features:
+- Player movement and phase switching.
+- Pulse spawning and collision detection.
+- Health, scoring, and countdown timer.
+- Win, lose, and restart states.
+
+Testing:
+- Successfully compiled and launched in MonoGame.
+- Core gameplay tested and working.
+
+Build:
+- Windows x64 standalone executable.
