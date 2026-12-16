@@ -1,0 +1,1 @@
+Asset log: Player.png, PulseCircle.png, PulseDiamond.png and Arena.png are original simple procedural graphics generated with AI assistance. GameFont.spritefont uses system Arial. Source assets are in src/PhaseRelay/Content.
