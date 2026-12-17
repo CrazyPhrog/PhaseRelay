@@ -6,11 +6,7 @@
 
 **Description Long:** Phase Relay is a single-player 2D arcade game set in an energy chamber. Move around incoming energy pulses and absorb the ones that match your current phase. The player automatically switches between cyan and amber every four seconds, shown by a phase countdown and warning ring. Pulses spawn at different sizes and speeds, and the pace increases as the round progresses. Collect 20 matching pulses within 60 seconds to charge the relay. Wrong-phase collisions cost a life and reset the scoring streak; three lost lives or a timeout ends the round. Consecutive matches earn increasing bonus points, and winning awards time and remaining-life bonuses. Randomized rounds and a locally saved best score encourage replay.
 
-**Genre:** Action (arcade)
-
 **Platform:** Windows PC; MonoGame DesktopGL / C# / .NET 8
-
-**Credits:** Axel Carmona, project developer. Original game concept, source, procedural PNG assets and documentation developed with AI assistance using ChatGPT. Built using the open-source MonoGame framework and the Microsoft .NET platform. No external music or asset packs are included. The retro artwork uses original low-resolution PNG textures and pixel title lettering; the interface uses an original bundled Phase Relay Pixel TrueType font through MonoGame SpriteFont.
 
 ## Controls
 
