@@ -10,6 +10,8 @@
 
 **Genre:** Action
 
+**Credits:** Axel Carmona, project developer and designer of the original game concept. Source, procedural PNG assets, and documentation developed with AI assistance using ChatGPT. Built using the open-source MonoGame framework and the Microsoft .NET platform. No external music or asset packs are included. The retro artwork uses original low-resolution PNG textures and pixel title lettering; the interface uses an original bundled Phase Relay Pixel TrueType font through MonoGame SpriteFont.
+
 ## Controls
 
 - WASD / arrow keys: move.
