@@ -8,6 +8,8 @@
 
 **Platform:** Windows PC; MonoGame DesktopGL / C# / .NET 8
 
+**Platform:** Action
+
 ## Controls
 
 - WASD / arrow keys: move.
