@@ -33,3 +33,9 @@
 /importer:FontDescriptionImporter
 /processor:FontDescriptionProcessor
 /build:GameFont.spritefont
+
+#begin TitleLogo.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/build:TitleLogo.png

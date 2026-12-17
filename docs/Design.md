@@ -1,8 +1,16 @@
 # Design
-Game1 coordinates states, shared SpriteBatch and HUD. InputHandler is a GameComponent. Player and PulseManager are DrawableGameComponents. Pulse is the small moving object managed by PulseManager. ScoreManager handles charge, lives, time, outcomes and high score without using MonoGame. GameState and Phase are enums. The content pipeline loads the textures and SpriteFont.
 
-This follows the same general component and manager pattern used in the earlier Breakout coursework. ScoreManager and the enums are portable C#; the input, sprite drawing, movement and collision code use MonoGame APIs and would need an adapter or conversion for Unity. Unity has not been tested.
+Phase Relay uses one traditional MonoGame project with the standard content pipeline. Game1 coordinates the screen states and shared SpriteBatch. InputHandler is a GameComponent. Player, PulseManager and Hud are DrawableGameComponents. Pulse stores individual movement data; PulseManager spawns, updates, draws and removes the pulses. ScoreManager controls charge, lives, score, time, streak, round outcomes and local best-score persistence without referencing MonoGame.
 
-The vertical slice adds automatic phase switching every four seconds, variable-size and variable-speed pulses, increasing difficulty, contact feedback, a score bonus on victory, and local best-score storage. Player owns its phase timer; Game1 displays it. PulseManager chooses each new pulse size (14–36 pixels) and speed (100–240 pixels per second, increasing with elapsed time up to 330). Pulse calculates its drawing and collision bounds from Size. ScoreManager still does not reference MonoGame; persistence is included here because it is small. If this feature expands, extract it into a separate class.
+The final game has:
+- Retro pixel-art sprites and a circuit-board arena, segmented HUD meters, a pixel title image and an original pixel font.
+- A 20-charge, 60-second objective and three lives.
+- An automatic four-second phase timer with a countdown and warning ring.
+- Random pulse phases, sizes of 14–36 pixels and variable speeds.
+- Difficulty escalation through rising speed and spawn frequency.
+- A streak bonus: +100 points for the first match, then an additional 25 per consecutive match up to +100 bonus per match. Actual damage resets the streak.
+- Victory bonus for remaining time and lives.
+- Win/lose/pause/retry states, title and results screen, and persistent score.
+- A separate score-final.txt file because the final scoring rules differ from v0.2.
 
-Source prepared with AI assistance. The developer reported successful compilation and playtesting of the vertical slice on Windows; Unity portability has not been tested.
+The code follows the component and manager organization of previous MonoGame coursework. Portability is demonstrated by the engine-independent score rules and state enums; MonoGame rendering and input would require a Unity adapter. No Unity implementation is supplied or tested.

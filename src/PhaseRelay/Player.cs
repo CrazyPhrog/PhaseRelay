@@ -91,7 +91,18 @@ namespace PhaseRelay
                 return;
 
             Color color = CurrentPhase == Phase.Cyan ? Color.Cyan : Color.Orange;
+            // Flash briefly after losing a life, and warn before a phase change.
+            if (game.Scores.IsInvulnerable &&
+                (int)(gameTime.TotalGameTime.TotalSeconds * 12) % 2 == 0)
+                color = color * 0.4f;
+
             game.SpriteBatch.Draw(texture, Bounds, color);
+
+            if (PhaseTimeLeft <= 1f)
+            {
+                Rectangle warning = new Rectangle((int)Position.X - 21, (int)Position.Y - 21, 42, 42);
+                game.SpriteBatch.Draw(texture, warning, Color.Yellow * 0.75f);
+            }
 
             Texture2D icon = CurrentPhase == Phase.Cyan ? cyanIcon : amberIcon;
             Rectangle iconBounds = new Rectangle((int)Position.X - 7, (int)Position.Y - 7, 14, 14);

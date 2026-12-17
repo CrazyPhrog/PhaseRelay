@@ -1,1 +1,1 @@
-NuGet dependencies are declared in PhaseRelay/PhaseRelay.csproj and are restored by Visual Studio or dotnet restore. Downloaded package caches are not committed.
+NuGet packages are declared in PhaseRelay/PhaseRelay.csproj and restored automatically. Do not commit package caches.

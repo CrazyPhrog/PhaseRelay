@@ -1,8 +1,18 @@
-# Build guide
-Open src/PhaseRelay.sln and build/run using Visual Studio. Restore the MonoGame MGCB local tool from src if necessary using dotnet tool restore. If the content pipeline reports a missing runtime, install the required supported .NET runtime or use the MonoGame version already configured by your course.
+# Final build
+Open src/PhaseRelay.sln in Visual Studio and test the final revision first.
 
-To publish a Windows release from the repository root:
+If necessary, run these commands from src:
 
-    dotnet publish src/PhaseRelay/PhaseRelay.csproj -c Release -r win-x64 --self-contained true -o PublishTemp
+    Unblock-File -Path ".\.config\dotnet-tools.json"
+    dotnet tool restore
+    dotnet build
 
-Zip the contents of PublishTemp, test from an extracted copy, and place the ZIP under build/1POC or build/2VS as appropriate. Keep any actual POC build and release notes when moving to the vertical slice.
+Then publish from src:
+
+    dotnet publish PhaseRelay/PhaseRelay.csproj -c Release -r win-x64 --self-contained true -o ../build/3Final/PhaseRelay
+
+Zip the entire published directory:
+
+    Compress-Archive -Path "../build/3Final/PhaseRelay/*" -DestinationPath "../build/3Final/PhaseRelay_Final.zip" -Force
+
+Extract the ZIP into a separate location and verify PhaseRelay.exe opens. Preserve the ZIP, release notes, updated source and documentation. Do not remove the earlier POC and VS builds in GitHub. Submit the final commit URL and build archive as required.

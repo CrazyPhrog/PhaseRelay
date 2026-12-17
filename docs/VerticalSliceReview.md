@@ -1,10 +1,11 @@
-# Code review
+# Vertical slice code review and peer gameplay review
 
-Game1 owns the state, content and HUD; InputHandler, Player and PulseManager are registered components. PulseManager owns the pulse list and depends on Player and ScoreManager for collision outcomes. Player also controls its automatic phase timer; Pulse stores its individual size and speed, while ScoreManager is engine-independent game logic. This keeps input, objects, scoring and the game loop separate. ScoreManager also saves the high score; a separate persistence class may be useful if that grows. Rectangle collision is intentionally simple and does not exactly match the round sprites.
+Source review: Game1 coordinates the round, InputHandler handles keys, Player handles phase and movement, PulseManager owns pulses and collision resolution, and ScoreManager owns charge, lives, timer and score. The classes have clear roles and are loosely coordinated through Game1. The renderer was originally part of Game1; later final revisions extract Hud as a drawable component. Rectangle collision is simple and can overestimate contact around the shapes.
 
-Peer gameplay reviewer:
+The developer reported successful playtesting of the vertical slice. Actual peer review remains pending.
+
+Peer name:
 Date:
-Actual observations and bugs:
-Improvement suggestion:
-
-The developer reported successful gameplay testing; actual peer review and peer observations are still pending.
+Build/commit:
+Observed bugs and reproduction steps:
+What would make the game more enjoyable:

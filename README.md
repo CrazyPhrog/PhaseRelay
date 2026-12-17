@@ -1,27 +1,37 @@
 # Phase Relay
 
-Game Name: Phase Relay
+**Game Name:** Phase Relay
 
-Description Short: Adapt to automatic phase changes and collect matching energy pulses.
+**Description Short:** Adapt to changing phases, collect pulses, and build a high-scoring streak.
 
-Description Long: Move around the arena as your energy phase automatically alternates between cyan and amber every four seconds. Incoming pulses vary in size and speed; collect matching pulses while avoiding mismatches. Reach the charge goal within the time limit. Losing all three lives or running out of time ends the round.
+**Description Long:** Phase Relay is a single-player 2D arcade game set in an energy chamber. Move around incoming energy pulses and absorb the ones that match your current phase. The player automatically switches between cyan and amber every four seconds, shown by a phase countdown and warning ring. Pulses spawn at different sizes and speeds, and the pace increases as the round progresses. Collect 20 matching pulses within 60 seconds to charge the relay. Wrong-phase collisions cost a life and reset the scoring streak; three lost lives or a timeout ends the round. Consecutive matches earn increasing bonus points, and winning awards time and remaining-life bonuses. Randomized rounds and a locally saved best score encourage replay.
 
-Genre: Action / Arcade
+**Genre:** Action (arcade)
 
-Platform: Windows PC / MonoGame
+**Platform:** Windows PC; MonoGame DesktopGL / C# / .NET 8
 
-Credits: Original game, code and assets created with AI assistance using ChatGPT. Built with the MonoGame framework. Arial is used as a system font.
-
-## Run
-
-Open src/PhaseRelay.sln using Visual Studio 2022 and run the PhaseRelay project. The MonoGame content pipeline builds PNG textures and GameFont.spritefont. Restore NuGet packages and the local MGCB tool if required.
+**Credits:** Axel Carmona, project developer. Original game concept, source, procedural PNG assets and documentation developed with AI assistance using ChatGPT. Built using the open-source MonoGame framework and the Microsoft .NET platform. No external music or asset packs are included. The retro artwork uses original low-resolution PNG textures and pixel title lettering; the interface uses an original bundled Phase Relay Pixel TrueType font through MonoGame SpriteFont.
 
 ## Controls
 
-WASD / arrows: Move. Phase switches automatically every four seconds. Enter: Start. P: Pause/resume. R: Restart after pause or end screen. Escape: menu from end screen or exit from title.
+- WASD / arrow keys: move.
+- Enter: start or retry.
+- P / Escape: pause or resume.
+- R: restart from pause or results.
+- M: return to main menu from pause or results.
+- Escape: return to menu from results; exit from title.
 
-## Milestone
+## Run from source
 
-0.2 Vertical Slice — 20 charge in 60 seconds, automatic phase switching, randomized pulse phases, sizes and speeds, increasing difficulty, contact feedback and a saved best score.
+Open src/PhaseRelay.sln in Visual Studio 2022. Restore NuGet packages and the MonoGame content tool, then run PhaseRelay. The content pipeline builds the PNG textures and GameFont.spritefont.
 
-The developer reported successful compilation and gameplay testing of this vertical slice on Windows. The playable Windows ZIP is in build/2VS. Peer review is pending.
+This is the final v1.0 source revision. The developer confirmed that the readable-font version ran successfully and uploaded the standalone Windows release. Download the final build from build/3Final/PhaseRelay_Final.zip, extract the entire archive and run PhaseRelay.exe. Earlier POC and Vertical Slice builds are preserved in build/1POC and build/2VS.
+
+## Documentation
+
+- docs/ClassUML.md and docs/ClassUML.png: class relationships.
+- docs/DeveloperLog.md: design decisions and technical debt.
+- docs/Postmortem.md: architecture, reusability, scope and reflection.
+- docs/Testing.md: final testing checklist and recorded observations.
+- docs/RubricReview.md: written final rubric review.
+- docs/VerticalSliceReview.md: previous code review and peer review form.
