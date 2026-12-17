@@ -1,1 +1,35 @@
-Build pending. Add tested build ZIP and actual release notes.
+Phase Relay – Version 1.0
+Final Game Release
+December 17, 2026
+
+**New Features**
+- Streak-based scoring and bonus points.
+- Improved HUD with charge, time and phase progress indicators.
+- Improved win, lose and pause screens.
+- Detailed end-of-game statistics.
+- Retro pixel-art sprites and arena.
+- Custom pixel font with improved readability.
+- Persistent high-score system.
+
+**Retained Gameplay Features**
+- Automatic phase switching every four seconds.
+- Randomized pulse sizes and movement speeds.
+- Increasing difficulty throughout each round.
+- Win, lose and restart functionality.
+
+**Testing**
+- Successfully compiled and launched in MonoGame.
+- Improved font readability following playtesting feedback.
+
+**Known Limitations**
+- Keyboard-only controls.
+- Fixed window resolution.
+- No music or sound effects.
+- Rectangle-based collision detection.
+
+**Build**
+- Windows x64 standalone executable.
+- MonoGame DesktopGL / C# / .NET 8.
+
+Developer
+Axel Carmona
