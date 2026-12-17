@@ -8,7 +8,7 @@
 
 **Platform:** Windows PC; MonoGame DesktopGL / C# / .NET 8
 
-**Platform:** Action
+**Genre:** Action
 
 ## Controls
 
